@@ -227,6 +227,20 @@ These synthetic outcomes are intended for educational experimentation and do not
 | 5 | Quality tests, red-teaming and documentation | Planned |
 | 6 | Final release and walkthrough | Planned |
 
+
+## Engineering Design Documentation
+
+- [RFC-001: Smart Resume-to-Job Matching Pipeline](docs/matching_pipeline_rfc.md)
+
+The RFC defines the proposed two-stage retrieval and ranking
+architecture, canonical skill taxonomy, explainable API contract,
+chronological validation strategy, fairness safeguards and
+operational fallback policies.
+
+The design targets 50,000 candidates, 5,000 active jobs and
+end-to-end p95 latency below 150 ms. These are proposed design
+targets, not measured production performance.
+
 ## Disclaimer
 
 This project is developed for educational purposes as part of an Applied AI & Machine Learning Virtual Internship. It is not intended for automated real-world hiring decisions.
