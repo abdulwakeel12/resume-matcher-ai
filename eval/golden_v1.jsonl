@@ -1,0 +1,120 @@
+{"candidate_id": "C0242", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0022", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "holdout", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0002", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Core ML stack and PyTorch with direct experience"}
+{"candidate_id": "C0249", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "holdout", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0067", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "holdout", "rationale": "ML experience and deployment tools but Python not listed"}
+{"candidate_id": "C0045", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "holdout", "rationale": "Python and API exposure but no ML toolkit evidence"}
+{"candidate_id": "C0243", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0023", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Core ML stack and FastAPI with direct experience"}
+{"candidate_id": "C0284", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "holdout", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0203", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "holdout", "rationale": "Scikit-learn exposure but little other ML evidence"}
+{"candidate_id": "C0011", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Core ML stack and deployment tools with direct experience"}
+{"candidate_id": "C0168", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "holdout", "rationale": "Core ML stack and PyTorch with direct experience"}
+{"candidate_id": "C0269", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "dev", "rationale": "ML background and deployment tools but Python not listed"}
+{"candidate_id": "C0182", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "dev", "rationale": "ML background and toolkit but Python not listed"}
+{"candidate_id": "C0010", "job_id": "J0009", "domain": "AI/ML", "relevance": 3, "split": "dev", "rationale": "Full ML stack and direct ML background"}
+{"candidate_id": "C0124", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Python and API background without ML toolkit"}
+{"candidate_id": "C0132", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "dev", "rationale": "Adjacent AI background and PyTorch but classical ML toolkit absent"}
+{"candidate_id": "C0285", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "holdout", "rationale": "Analytics and Python background with limited ML evidence"}
+{"candidate_id": "C0017", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "dev", "rationale": "Data science background and core ML toolkit but engineering deployment unclear"}
+{"candidate_id": "C0114", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "dev", "rationale": "Data science background and core ML toolkit but engineering deployment unclear"}
+{"candidate_id": "C0235", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "holdout", "rationale": "Analytics and Python with limited ML engineering evidence"}
+{"candidate_id": "C0125", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Python deployment background without ML toolkit"}
+{"candidate_id": "C0254", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "holdout", "rationale": "AI background and model deployment tools but classical ML toolkit absent"}
+{"candidate_id": "C0156", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Deployment and Python skills without core ML evidence"}
+{"candidate_id": "C0005", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Scikit-learn and Docker exposure but frontend background"}
+{"candidate_id": "C0093", "job_id": "J0009", "domain": "AI/ML", "relevance": 2, "split": "holdout", "rationale": "AI background and model deployment tools but classical ML toolkit absent"}
+{"candidate_id": "C0237", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Python and scikit-learn exposure but full stack background"}
+{"candidate_id": "C0192", "job_id": "J0009", "domain": "AI/ML", "relevance": 0, "split": "holdout", "rationale": "Web background without ML or Python evidence"}
+{"candidate_id": "C0090", "job_id": "J0009", "domain": "AI/ML", "relevance": 1, "split": "dev", "rationale": "Python and NLP exposure but backend background"}
+{"candidate_id": "C0123", "job_id": "J0009", "domain": "AI/ML", "relevance": 0, "split": "dev", "rationale": "Web graduate without ML or Python evidence"}
+{"candidate_id": "C0293", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "API and database tooling but limited backend core evidence"}
+{"candidate_id": "C0126", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "holdout", "rationale": "Backend experience and API stack but SQL not listed"}
+{"candidate_id": "C0062", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "dev", "rationale": "Backend experience and database stack but FastAPI absent"}
+{"candidate_id": "C0058", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "dev", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0140", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "dev", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0278", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "dev", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0130", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "dev", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0252", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "Backend background and tooling but core programming and API evidence limited"}
+{"candidate_id": "C0219", "job_id": "J0007", "domain": "Python Backend", "relevance": 0, "split": "dev", "rationale": "Git alone does not establish backend capability"}
+{"candidate_id": "C0110", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "holdout", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0028", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "holdout", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0177", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "holdout", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0205", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "dev", "rationale": "Backend experience and API stack but SQL absent"}
+{"candidate_id": "C0074", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "holdout", "rationale": "Python and SQL foundation but API evidence absent"}
+{"candidate_id": "C0266", "job_id": "J0007", "domain": "Python Backend", "relevance": 3, "split": "dev", "rationale": "Direct backend experience and full core stack"}
+{"candidate_id": "C0022", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "dev", "rationale": "Adjacent ML engineering with Python API and deployment tools but SQL and REST absent"}
+{"candidate_id": "C0171", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "holdout", "rationale": "DevOps background with Python REST and database tooling but FastAPI absent"}
+{"candidate_id": "C0085", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "dev", "rationale": "Web background with Python SQL and REST but FastAPI absent"}
+{"candidate_id": "C0258", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "holdout", "rationale": "Python and SQL analytics background without API evidence"}
+{"candidate_id": "C0191", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "holdout", "rationale": "ML engineering with Python FastAPI and Docker but SQL and REST absent"}
+{"candidate_id": "C0189", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "holdout", "rationale": "Python and FastAPI in AI background without database or REST evidence"}
+{"candidate_id": "C0274", "job_id": "J0007", "domain": "Python Backend", "relevance": 2, "split": "dev", "rationale": "Full stack background with REST and SQL but Python and FastAPI absent"}
+{"candidate_id": "C0268", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "holdout", "rationale": "Python and deployment skills but backend API evidence limited"}
+{"candidate_id": "C0109", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "Frontend background with REST and FastAPI but Python and SQL absent"}
+{"candidate_id": "C0178", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "REST exposure but limited Python backend evidence"}
+{"candidate_id": "C0055", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "Python and deployment background without API or database evidence"}
+{"candidate_id": "C0220", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "SQL exposure only"}
+{"candidate_id": "C0019", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "dev", "rationale": "Python and SQL data science background without API evidence"}
+{"candidate_id": "C0012", "job_id": "J0007", "domain": "Python Backend", "relevance": 1, "split": "holdout", "rationale": "Python and SQL analytics background without API evidence"}
+{"candidate_id": "C0203", "job_id": "J0007", "domain": "Python Backend", "relevance": 0, "split": "holdout", "rationale": "Scikit-learn alone does not establish backend capability"}
+{"candidate_id": "C0098", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "Node exposure but core frontend evidence absent"}
+{"candidate_id": "C0149", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "dev", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0021", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "holdout", "rationale": "Node exposure but core frontend evidence absent"}
+{"candidate_id": "C0282", "job_id": "J0011", "domain": "Frontend", "relevance": 2, "split": "holdout", "rationale": "Direct frontend experience and React JavaScript but Git absent"}
+{"candidate_id": "C0029", "job_id": "J0011", "domain": "Frontend", "relevance": 2, "split": "dev", "rationale": "React Git and Node foundation but JavaScript not listed"}
+{"candidate_id": "C0080", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "JavaScript and Node foundation but React absent"}
+{"candidate_id": "C0038", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "holdout", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0241", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "React exposure but limited other frontend evidence"}
+{"candidate_id": "C0158", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "holdout", "rationale": "Node exposure but core frontend evidence absent"}
+{"candidate_id": "C0178", "job_id": "J0011", "domain": "Frontend", "relevance": 2, "split": "holdout", "rationale": "React Git and REST foundation but JavaScript not listed"}
+{"candidate_id": "C0079", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "holdout", "rationale": "JavaScript and Git foundation but React absent"}
+{"candidate_id": "C0245", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "dev", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0176", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "dev", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0169", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "holdout", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0233", "job_id": "J0011", "domain": "Frontend", "relevance": 3, "split": "holdout", "rationale": "Direct frontend experience and full core stack"}
+{"candidate_id": "C0157", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "holdout", "rationale": "Data science background without frontend evidence"}
+{"candidate_id": "C0046", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "holdout", "rationale": "AI graduate without frontend evidence"}
+{"candidate_id": "C0103", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "AI background without frontend evidence"}
+{"candidate_id": "C0144", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "Node exposure in analytics background"}
+{"candidate_id": "C0099", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "holdout", "rationale": "REST alone does not establish frontend capability"}
+{"candidate_id": "C0272", "job_id": "J0011", "domain": "Frontend", "relevance": 2, "split": "dev", "rationale": "Full stack background with React JavaScript and Node but Git absent"}
+{"candidate_id": "C0225", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "Analytics background without frontend evidence"}
+{"candidate_id": "C0160", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "holdout", "rationale": "JavaScript exposure in AI background"}
+{"candidate_id": "C0130", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "Git and REST exposure but backend background"}
+{"candidate_id": "C0195", "job_id": "J0011", "domain": "Frontend", "relevance": 1, "split": "dev", "rationale": "Git exposure but DevOps background"}
+{"candidate_id": "C0037", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "REST alone does not establish frontend capability"}
+{"candidate_id": "C0135", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "holdout", "rationale": "AI graduate without frontend evidence"}
+{"candidate_id": "C0023", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "ML background without frontend evidence"}
+{"candidate_id": "C0189", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "AI background without frontend evidence"}
+{"candidate_id": "C0238", "job_id": "J0011", "domain": "Frontend", "relevance": 0, "split": "dev", "rationale": "Data science background without frontend evidence"}
+{"candidate_id": "C0102", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0032", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0064", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0258", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "holdout", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0127", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0281", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "holdout", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0222", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "holdout", "rationale": "SQL and BI foundation but Excel and statistics absent"}
+{"candidate_id": "C0175", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "dev", "rationale": "Analytics background and SQL statistics BI but Excel absent"}
+{"candidate_id": "C0215", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "holdout", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0054", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "holdout", "rationale": "SQL Excel and visualization foundation but statistics absent"}
+{"candidate_id": "C0052", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "holdout", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0285", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0050", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "holdout", "rationale": "Analytics background and Excel BI but SQL and statistics absent"}
+{"candidate_id": "C0143", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "dev", "rationale": "Analytics background and Excel statistics but SQL absent"}
+{"candidate_id": "C0297", "job_id": "J0005", "domain": "Data Analytics", "relevance": 3, "split": "dev", "rationale": "Direct analytics background and full core stack"}
+{"candidate_id": "C0160", "job_id": "J0005", "domain": "Data Analytics", "relevance": 1, "split": "holdout", "rationale": "Python exposure but AI background without analytics toolkit"}
+{"candidate_id": "C0256", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "dev", "rationale": "Web background without analytics evidence"}
+{"candidate_id": "C0239", "job_id": "J0005", "domain": "Data Analytics", "relevance": 1, "split": "holdout", "rationale": "Python exposure alone"}
+{"candidate_id": "C0216", "job_id": "J0005", "domain": "Data Analytics", "relevance": 1, "split": "dev", "rationale": "Python and visualization exposure but frontend background"}
+{"candidate_id": "C0135", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "dev", "rationale": "AI graduate without analytics evidence"}
+{"candidate_id": "C0086", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "dev", "rationale": "TensorFlow alone does not establish analytics capability"}
+{"candidate_id": "C0293", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "dev", "rationale": "Backend graduate without analytics evidence"}
+{"candidate_id": "C0058", "job_id": "J0005", "domain": "Data Analytics", "relevance": 1, "split": "dev", "rationale": "SQL and Python in backend background but analytics toolkit limited"}
+{"candidate_id": "C0029", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "holdout", "rationale": "Frontend graduate without analytics evidence"}
+{"candidate_id": "C0072", "job_id": "J0005", "domain": "Data Analytics", "relevance": 1, "split": "dev", "rationale": "Python exposure but no analytics toolkit"}
+{"candidate_id": "C0095", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "dev", "rationale": "Data science background with SQL visualization and Pandas but Excel and statistics absent"}
+{"candidate_id": "C0098", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "holdout", "rationale": "Node alone does not establish analytics capability"}
+{"candidate_id": "C0252", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "holdout", "rationale": "Backend background without analytics evidence"}
+{"candidate_id": "C0038", "job_id": "J0005", "domain": "Data Analytics", "relevance": 0, "split": "holdout", "rationale": "Frontend background without analytics evidence"}
+{"candidate_id": "C0231", "job_id": "J0005", "domain": "Data Analytics", "relevance": 2, "split": "dev", "rationale": "Data science background with SQL statistics and visualization but Excel absent"}
